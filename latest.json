@@ -1,0 +1,11 @@
+{
+  "version": "0.1.3",
+  "notes": "- Première publication de Ziman\n- Première publication de Ziman (avec le jeton de publication)\n- Mémoire du projet : une étape à la fois, dans l'ordre\n- Mémoire du projet : dépôts créés, branche de sauvegarde\n- Chantier A1 en pause : travail en cours des agents et état du projet\n- Fondations du chantier A1 : contenu en JSON, vérificateur, guides\n- Mémoire du projet : niveaux très élevé et maximum pour les deux moteurs\n- Mémoire du projet : conseiller moteur et effort à chaque réponse\n- Mémoire du projet : Fable 5.2 utilisable si nécessaire\n- Audio en voix de synthèse dans les 4 langues (aucune voix humaine)\n- Publication construite sur le PC Windows, publiée sur GitHub\n- Passer l'application en « écrit uniquement » (audio désactivé)\n- Prototype Ziman : unité A1-1 dans 6 cours, interface en 4 langues\n- Initial commit",
+  "pub_date": "2026-11-27T23:54:46.601Z",
+  "commit": "b793cee0693a01269dbcad428a3c2d4388737ad3",
+  "platforms": {
+    "web": {
+      "url": "https://shiirokenshin.github.io/ziman-versions/"
+    }
+  }
+}
